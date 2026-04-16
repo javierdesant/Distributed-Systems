@@ -1,5 +1,6 @@
 package com.javierdesant;
 
+import java.math.BigInteger;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
@@ -26,20 +27,20 @@ public class FactorialsExercise implements Exercise {
             }
         } while (i < 0);
 
-        System.out.println("Factorial of " + i + " is " + calcFactorial(i));
+        System.out.println("Factorial of " + i + " is " + calcFactorial(BigInteger.valueOf(i)));
 
         sc.close();
     }
 
-    private static int calcFactorial(int i) {
-        if (i < 0) {
+    private static BigInteger calcFactorial(BigInteger i) {
+        if (i.compareTo(BigInteger.ZERO) < 0) {
             throw new IllegalArgumentException("i must be positive");
         }
 
-        if (i == 0) {
-            return 1;
+        if (i.compareTo(BigInteger.ZERO) == 0) {
+            return BigInteger.ONE;
         } else {
-            return i * calcFactorial(i - 1);
+            return i.multiply(calcFactorial(i.subtract(BigInteger.ONE)));
         }
     }
 }
