@@ -1,6 +1,7 @@
 package com.javierdesant;
 
 import com.javierdesant.publications.PublisherExercise;
+import com.javierdesant.threads.ThreadsExercise;
 
 import java.util.LinkedList;
 import java.util.List;
@@ -31,6 +32,7 @@ public class Main {
         exercises.add(new FactorialsExercise());
         exercises.add(new PublisherExercise());
         exercises.add(new CommandsExercise());
+        exercises.add(new ThreadsExercise());
 
         return exercises;
     }
