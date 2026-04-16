@@ -1,13 +1,12 @@
 package com.javierdesant;
 
 import java.util.InputMismatchException;
-import java.util.NoSuchElementException;
 import java.util.Scanner;
 
-public class Exercise1 implements Exercise {
+public class FactorialsExercise implements Exercise {
     @Override
     public void run() {
-        Exercise1.main(new String[0]);
+        FactorialsExercise.main(new String[0]);
     }
 
     public static void main(String[] args) {
@@ -29,7 +28,7 @@ public class Exercise1 implements Exercise {
 
         System.out.println("Factorial of " + i + " is " + calcFactorial(i));
 
-
+        sc.close();
     }
 
     private static int calcFactorial(int i) {
