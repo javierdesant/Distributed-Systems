@@ -30,6 +30,7 @@ public class Main {
         List<Exercise> exercises = new LinkedList<>();
         exercises.add(new FactorialsExercise());
         exercises.add(new PublisherExercise());
+        exercises.add(new CommandsExercise());
 
         return exercises;
     }
