@@ -1,4 +1,6 @@
-package com.javierdesant;
+package com.javierdesant.sheet1;
+
+import com.javierdesant.Exercise;
 
 import java.util.HashSet;
 import java.util.Scanner;

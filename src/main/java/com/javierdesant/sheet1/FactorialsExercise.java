@@ -1,4 +1,6 @@
-package com.javierdesant;
+package com.javierdesant.sheet1;
+
+import com.javierdesant.Exercise;
 
 import java.math.BigInteger;
 import java.util.InputMismatchException;

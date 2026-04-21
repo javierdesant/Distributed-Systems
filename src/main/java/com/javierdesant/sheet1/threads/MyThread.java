@@ -1,4 +1,4 @@
-package com.javierdesant.threads;
+package com.javierdesant.sheet1.threads;
 
 public class MyThread extends Thread {
     private final int id;

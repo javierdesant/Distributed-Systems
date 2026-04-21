@@ -1,7 +1,9 @@
 package com.javierdesant;
 
-import com.javierdesant.publications.PublisherExercise;
-import com.javierdesant.threads.ThreadsExercise;
+import com.javierdesant.sheet1.CommandsExercise;
+import com.javierdesant.sheet1.FactorialsExercise;
+import com.javierdesant.sheet1.publications.PublisherExercise;
+import com.javierdesant.sheet1.threads.ThreadsExercise;
 
 import java.util.LinkedList;
 import java.util.List;

@@ -1,4 +1,4 @@
-package com.javierdesant.publications;
+package com.javierdesant.sheet1.publications;
 
 
 public class Book extends Publication {

@@ -1,7 +1,6 @@
-package com.javierdesant.publications;
+package com.javierdesant.sheet1.publications;
 
 import com.javierdesant.Exercise;
-import com.javierdesant.FactorialsExercise;
 
 public class PublisherExercise implements Exercise {
 

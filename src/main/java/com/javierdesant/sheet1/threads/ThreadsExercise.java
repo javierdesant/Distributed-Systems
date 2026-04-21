@@ -1,4 +1,4 @@
-package com.javierdesant.threads;
+package com.javierdesant.sheet1.threads;
 
 import com.javierdesant.Exercise;
 

@@ -1,4 +1,4 @@
-package com.javierdesant.publications;
+package com.javierdesant.sheet1.publications;
 
 public class Publication implements Printable {
     private final String title;
