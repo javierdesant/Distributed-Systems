@@ -16,7 +16,7 @@ public class FactorialsExercise implements Exercise {
         Scanner sc = new Scanner(System.in);
         int i = -1;
 
-        System.out.println("Type a number:");
+        System.out.println("Type a number to calculate its factorial:");
         do {
             try {
                 System.out.print(" > ");
