@@ -1,7 +1,9 @@
 package com.javierdesant.sheet1.publications;
 
 
-public class Book extends Publication {
+import com.javierdesant.sheet2.Display;
+
+public class Book extends Publication implements Display {
     private static final ISBN DEFAULT_ISBN = new ISBN("978-3-16-148410-0");
 
     private final String author;

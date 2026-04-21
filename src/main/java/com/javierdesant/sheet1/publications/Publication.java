@@ -1,6 +1,8 @@
 package com.javierdesant.sheet1.publications;
 
-public class Publication implements Printable {
+import com.javierdesant.sheet2.Display;
+
+public class Publication implements Printable, Display {
     private final String title;
     private final String language;
     private final float price;
