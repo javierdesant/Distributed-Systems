@@ -1,6 +1,6 @@
 package com.javierdesant.sheet1.publications;
 
-import com.javierdesant.sheet2.Display;
+import com.javierdesant.sheet2.displays.Display;
 
 public class Publication implements Printable, Display {
     private final String title;

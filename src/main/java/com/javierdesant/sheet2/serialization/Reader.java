@@ -1,6 +1,6 @@
 package com.javierdesant.sheet2.serialization;
 
-import com.javierdesant.sheet2.Display;
+import com.javierdesant.sheet2.displays.Display;
 
 import java.io.FileInputStream;
 import java.io.IOException;

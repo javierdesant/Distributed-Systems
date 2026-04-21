@@ -1,4 +1,4 @@
-package com.javierdesant.sheet2;
+package com.javierdesant.sheet2.displays;
 
 public class Car implements Display {
     public String colour;

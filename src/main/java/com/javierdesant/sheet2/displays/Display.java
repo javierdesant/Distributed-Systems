@@ -1,4 +1,4 @@
-package com.javierdesant.sheet2;
+package com.javierdesant.sheet2.displays;
 
 import java.io.Serializable;
 
