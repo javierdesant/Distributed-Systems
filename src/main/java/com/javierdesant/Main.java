@@ -5,7 +5,7 @@ import com.javierdesant.sheet1.FactorialsExercise;
 import com.javierdesant.sheet1.publications.PublisherExercise;
 import com.javierdesant.sheet1.threads.ThreadsExercise;
 import com.javierdesant.sheet2.DisplayerExercise;
-import com.javierdesant.sheet2.IOExercise;
+import com.javierdesant.sheet2.serialization.IOExercise;
 
 import java.io.IOException;
 import java.util.LinkedList;

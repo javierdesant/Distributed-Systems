@@ -1,4 +1,7 @@
-package com.javierdesant.sheet2;
+package com.javierdesant.sheet2.serialization;
+
+import com.javierdesant.sheet2.Display;
+import com.javierdesant.sheet2.DisplayerExercise;
 
 import java.io.File;
 import java.io.FileOutputStream;
