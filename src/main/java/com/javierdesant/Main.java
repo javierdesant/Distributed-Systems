@@ -18,8 +18,12 @@ public class Main {
     public static void main(String[] args) throws IOException {
         List<List<Exercise>> exercises = getExercises();
 
+        System.out.println(" ### Java Exercises ### ");
+        System.out.println();
+        System.out.println();
+
         for (List<Exercise> sheet : exercises) {
-            System.out.println(" ### Java Exercises - Sheet " + (exercises.indexOf(sheet) + FIRST_SHEET_NUMBER) + " ### ");
+            System.out.println(" ## Sheet " + (exercises.indexOf(sheet) + FIRST_SHEET_NUMBER) + " ## ");
             System.out.println();
 
             for (Exercise exercise : sheet) {
