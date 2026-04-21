@@ -26,7 +26,5 @@ public class ThreadsExercise implements Exercise {
 
         System.out.println();
         System.out.println("Goodbye!");
-
-        sc.close();
     }
 }

@@ -30,7 +30,5 @@ public class CommandsExercise implements Exercise {
 
         System.out.println("You typed:");
         inputSet.forEach(System.out::println);
-
-        sc.close();
     }
 }

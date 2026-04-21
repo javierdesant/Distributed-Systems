@@ -30,8 +30,6 @@ public class FactorialsExercise implements Exercise {
         } while (i < 0);
 
         System.out.println("Factorial of " + i + " is " + calcFactorial(BigInteger.valueOf(i)));
-
-        sc.close();
     }
 
     private static BigInteger calcFactorial(BigInteger i) {
