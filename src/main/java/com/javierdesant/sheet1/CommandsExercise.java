@@ -23,8 +23,8 @@ public class CommandsExercise implements Exercise {
         System.out.println("Type something! (Repeated input will be ignored)");
 
         while (!input.equals(COMMAND_EXIT)) {
-        System.out.print(" > ");
-        input = sc.nextLine();
+            System.out.print(" > ");
+            input = sc.nextLine();
             inputSet.add(input);
         }
 
