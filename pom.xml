@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.javierdesant</groupId>
-    <artifactId>DS_sheet1</artifactId>
+    <artifactId>Distributed-Systems</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
