@@ -14,8 +14,7 @@ public class MyThread extends Thread {
             if ((i + 1) % 2 == 0) {
                 try {
                     Thread.sleep(3000);
-                } catch (InterruptedException ex) {
-                    System.err.println("Thread " + id + " interrupted");
+                } catch (InterruptedException ignored) {
                 }
             }
         }
