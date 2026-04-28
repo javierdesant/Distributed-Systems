@@ -6,6 +6,7 @@ import com.javierdesant.sheet1.publications.PublisherExercise;
 import com.javierdesant.sheet1.threads.ThreadsExercise;
 import com.javierdesant.sheet2.displays.DisplayerExercise;
 import com.javierdesant.sheet2.serialization.IOExercise;
+import com.javierdesant.sheet3.HousingExercise;
 
 import java.io.IOException;
 import java.util.LinkedList;
@@ -46,6 +47,7 @@ public class Main {
         List<List<Exercise>> exercises = new LinkedList<>();
         exercises.add(sheet1());
         exercises.add(sheet2());
+        exercises.add(sheet3());
 
         return exercises;
     }
@@ -64,6 +66,13 @@ public class Main {
         List<Exercise> exercises = new LinkedList<>();
         exercises.add(new DisplayerExercise());
         exercises.add(new IOExercise());
+
+        return exercises;
+    }
+
+    private static List<Exercise> sheet3() {
+        List<Exercise> exercises = new LinkedList<>();
+        exercises.add(new HousingExercise());
 
         return exercises;
     }
