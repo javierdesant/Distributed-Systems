@@ -23,12 +23,12 @@ public class CommandsExercise implements Exercise {
         System.out.println("Type something! (Repeated input will be ignored)");
 
         while (!input.equals(COMMAND_EXIT)) {
-            System.out.print(" > ");
+            System.out.print(" ? ");
             input = sc.nextLine();
-            inputSet.add(input);
+            inputSet.add(input.trim());
         }
 
         System.out.println("You typed:");
-        inputSet.forEach(System.out::println);
+        inputSet.forEach(s -> System.out.println(" > " + s));
     }
 }

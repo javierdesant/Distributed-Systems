@@ -19,13 +19,14 @@ public class FactorialsExercise implements Exercise {
         System.out.println("Type a number to calculate its factorial:");
         do {
             try {
-                System.out.print(" > ");
+                System.out.print(" ? ");
                 i = sc.nextInt();
                 if (i < 0) {
-                    System.out.println("Negative numbers are not allowed");
+                    System.err.println(" > Negative numbers are not allowed");
                 }
             } catch (InputMismatchException ex) {
-                System.out.println("Type a number");
+                System.err.println(" > Type a number");
+                sc.nextLine();
             }
         } while (i < 0);
 
