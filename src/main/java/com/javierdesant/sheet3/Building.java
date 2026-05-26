@@ -1,9 +1,11 @@
 package com.javierdesant.sheet3;
 
+import com.javierdesant.sheet4.IBuilding;
+
 import java.util.HashSet;
 import java.util.Set;
 
-public class Building {
+public class Building implements IBuilding {
     private final String name;
     private final Set<Room> rooms;
 
@@ -18,6 +20,7 @@ public class Building {
         this(name, new HashSet<>());
     }
 
+    @Override
     public Room findRoomByName(String name) {
         return rooms.stream()
                 .filter(room -> room.getName().equals(name))
@@ -25,14 +28,17 @@ public class Building {
                 .orElse(null);
     }
 
+    @Override
     public void addRoom(String name, int floor, int size) {
         rooms.add(new Room(name, floor, size));
     }
 
+    @Override
     public Set<Room> getRooms() {
         return new HashSet<>(rooms);
     }
 
+    @Override
     public String getName() {
         return name;
     }

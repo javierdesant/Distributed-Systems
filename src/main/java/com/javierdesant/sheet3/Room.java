@@ -1,6 +1,8 @@
 package com.javierdesant.sheet3;
 
-public class Room {
+import java.io.Serializable;
+
+public class Room implements Serializable {
     private final String name;
     private final int floor;
     private int size;
