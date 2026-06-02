@@ -2,6 +2,7 @@ package com.javierdesant.sheet5;
 
 import java.rmi.Naming;
 import java.rmi.RemoteException;
+import java.util.Collection;
 
 public class BuildingClient {
     public static void main(String[] args) throws Exception {
@@ -20,14 +21,14 @@ public class BuildingClient {
             System.out.println("Should be null: " + server.findRoom("Garage"));
             System.out.println(server.getRooms());
             System.out.println("index 1: " + server.getName());
-            System.out.println("Total size: " + getTotalSize(server));
+            System.out.println("Total size: " + getTotalSize(server.getRooms()));
             server.setBuilding(0);
             System.out.println("index 0: " + server.getName());
-            System.out.println("Total size: " + getTotalSize(server));
+            System.out.println("Total size: " + getTotalSize(server.getRooms()));
             server.addRoom("Labyrinth", 1, 4444);
             System.out.print("Added size: ");
             System.out.println(server.findRoom("Labyrinth").getSize());
-            System.out.println("Total size: " + getTotalSize(server));
+            System.out.println("Total size: " + getTotalSize(server.getRooms()));
         } catch (Exception e) {
             System.out.println("com.javierdesant.rmi.BuildingClient: " + e.getMessage());
             e.printStackTrace();
@@ -35,8 +36,8 @@ public class BuildingClient {
 
     }
 
-    private static int getTotalSize(IBuildingServer server) throws RemoteException {
-        return server.getRooms().stream()
+    private static int getTotalSize(Collection<Room> rooms) throws RemoteException {
+        return rooms.stream()
                 .mapToInt(Room::getSize)
                 .sum();
     }
