@@ -7,11 +7,11 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 
-public class BuildingServerImpl extends UnicastRemoteObject implements IBuildingServer {
+public class BuildingServer extends UnicastRemoteObject implements IBuildingServer {
     private final List<Building> buildings;
     private int index;
 
-    public BuildingServerImpl() throws RemoteException {
+    public BuildingServer() throws RemoteException {
         this.buildings = new ArrayList<>();
         Building b1 = new Building("Odysseus");
         b1.addRoom("Living Room", 1, 25);
@@ -27,7 +27,7 @@ public class BuildingServerImpl extends UnicastRemoteObject implements IBuilding
     public static void main(String[] args) {
 
         try {
-            BuildingServerImpl server = new BuildingServerImpl();
+            BuildingServer server = new BuildingServer();
             Naming.rebind("myServer", server);
             System.out.println("The server is up");
 
