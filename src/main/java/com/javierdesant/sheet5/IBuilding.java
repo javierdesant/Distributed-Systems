@@ -4,14 +4,12 @@ import java.rmi.Remote;
 import java.rmi.RemoteException;
 import java.util.Set;
 
-public interface IBuildingServer extends Remote {
-    void setBuilding(int index) throws RemoteException;
+public interface IBuilding extends Remote {
+    IRoom findRoom(String s) throws RemoteException;
 
     void addRoom(String name, int floor, int size) throws RemoteException;
 
-    Room findRoom(String name) throws RemoteException;
-
-    Set<Room> getRooms() throws RemoteException;
+    Set<IRoom> getRooms() throws RemoteException;
 
     String getName() throws RemoteException;
 }

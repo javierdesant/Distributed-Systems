@@ -1,13 +1,14 @@
 package com.javierdesant.sheet5;
 
-import java.io.Serializable;
+import java.rmi.RemoteException;
+import java.rmi.server.UnicastRemoteObject;
 
-public class Room implements Serializable {
+public class Room extends UnicastRemoteObject implements IRoom {
     private final String name;
     private final int floor;
     private int size;
 
-    public Room(String name, int floor, int size) {
+    public Room(String name, int floor, int size) throws RemoteException {
         assert name != null : "Name must not be null";
         this.name = name;
         this.floor = floor;
